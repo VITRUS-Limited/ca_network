@@ -1,4 +1,4 @@
-import { Award, Calendar, Zap, Gem, Laptop, ExternalLink } from 'lucide-react';
+import { Award, Calendar, Zap, Gem } from 'lucide-react';
 import FadeUpSection from '../components/FadeUpSection';
 
 export default function BusinessEducation() {
@@ -135,57 +135,6 @@ export default function BusinessEducation() {
                             <div className="flex items-center gap-2 bg-white/10 backdrop-blur-md px-4 py-2.5 rounded-xl border border-white/10">
                                 <Gem size={15} className="text-[#B8D333]" />
                                 <span>點燃心中夢想，跨越領袖格局</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </FadeUpSection>
-
-            {/* 06. 耀升雲端系統入口 */}
-            <FadeUpSection delay={150}>
-                <div id="learning" className="bg-linear-to-br from-[#034E72] to-[#023752] rounded-[40px] text-white p-8 mt-12 md:p-14 relative overflow-hidden shadow-xl border border-white/10 transform-gpu">
-                    <div className="absolute -right-10 -bottom-10 w-96 h-96 bg-[#B8D333]/10 rounded-full filter blur-3xl animate-pulse"></div>
-                    <div className="absolute -left-20 -top-20 w-80 h-80 bg-white/5 rounded-full filter blur-2xl"></div>
-
-                    <div className="grid lg:grid-cols-12 gap-10 lg:gap-14 items-center relative z-10">
-                        <div className="lg:col-span-6 space-y-6 flex flex-col items-start text-left">
-                            <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md px-3.5 py-1.5 rounded-xl border border-white/10 text-xs font-bold text-[#B8D333]">
-                                <Laptop size={14} />
-                                <span>Digital Ecosystem · 智慧數碼輔能</span>
-                            </div>
-
-                            <div className="space-y-3">
-                                <h3 className="text-2xl md:text-3xl font-black tracking-wide leading-tight">
-                                    24/7 全天候雲端 e-Learning 平台
-                                </h3>
-                                <p className="text-slate-200/90 text-sm md:text-base leading-relaxed pt-2">
-                                    我們將 40 年來的實體教育資產，完美注入尖端數字化雲端系統。打破時間與地域限制，系統內建專門錄製的PTC線上影音課程及耀升各個大型會議的重點精華節錄，讓學員隨時隨地利用碎片化時間精進自我，全方位輔能夥伴無無縫進行跨境大健康展業。
-                                </p>
-                            </div>
-
-                            <div className="pt-2 w-full sm:w-auto">
-                                <a
-                                    href="https://canetwork.me"
-                                    target="_blank"
-                                    rel="noopener noreferrer"
-                                    className="bg-[#B8D333] hover:bg-[#9fb824] text-[#034E72] font-black text-sm px-8 py-4 rounded-xl shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-0.5 flex items-center justify-center gap-2.5 accent-pulse group w-full sm:w-auto"
-                                >
-                                    <span>即刻進入線上學習系統</span>
-                                    <ExternalLink size={16} className="group-hover:translate-x-0.5 transition-transform duration-300" />
-                                </a>
-                            </div>
-                        </div>
-
-                        <div className="lg:col-span-6 flex justify-center lg:justify-end w-full mt-6 lg:mt-0">
-                            <div className="relative w-full max-w-115 lg:max-w-none md:aspect-video lg:aspect-video bg-slate-950/40 p-1.5 border border-white/15 rounded-2xl overflow-hidden shadow-2xl transform lg:rotate-1 hover:rotate-0 transition-transform duration-500 group">
-                                <div className="w-full h-full rounded-xl overflow-hidden relative">
-                                    <img
-                                        src="https://firebasestorage.googleapis.com/v0/b/ca-hub-e71b8.appspot.com/o/homePage%2Fe-learning%20business.png?alt=media&token=59b3881e-5590-4079-ab04-ce7dfe11ce9b"
-                                        alt="CA E-Learning Nutrition Class"
-                                        className="w-full h-full object-cover opacity-95 [image-rendering:-webkit-optimize-contrast] transform-gpu group-hover:scale-103 transition-transform duration-700 ease-out"
-                                    />
-                                    <div className="absolute inset-0 bg-linear-to-tr from-transparent via-white/5 to-white/10 pointer-events-none"></div>
-                                </div>
                             </div>
                         </div>
                     </div>

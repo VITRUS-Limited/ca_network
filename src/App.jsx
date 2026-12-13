@@ -67,14 +67,6 @@ export default function App() {
                                     )}
                                 </button>
                             ))}
-                            <a
-                                href="https://canetwork.me"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="py-2 transition-colors hover:text-[#034E72]"
-                            >
-                                e-Learning
-                            </a>
                         </nav>
 
                         <div className="hidden md:flex justify-end">
@@ -104,14 +96,6 @@ export default function App() {
                                 )}
                             </button>
                         ))}
-                        <a
-                            href="https://canetwork.me"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="pb-1.5 transition-colors shrink-0 text-slate-400"
-                        >
-                            e-Learning
-                        </a>
                     </nav>
 
                 </header>

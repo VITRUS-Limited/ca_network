@@ -211,23 +211,12 @@ export default function Footer({ setActiveTab }) {
                         </ul>
                     </div>
 
-                    {/* ==================== 欄位 5：雲端系統與花絮 ==================== */}
+                    {/* ==================== 欄位 5：資源及連結 ==================== */}
                     <div className="lg:col-span-2 text-left space-y-4">
                         <h4 className="text-s font-black uppercase tracking-wider text-white border-l-2 border-[#B8D333] pl-2">
                             資源及連結
                         </h4>
                         <ul className="space-y-2.5 text-s font-semibold text-slate-400">
-                            <li>
-                                <a
-                                    href="https://canetwork.me"
-                                    target="_blank"
-                                    rel="noopener noreferrer"
-                                    className="hover:text-[#B8D333] transition-colors flex items-center gap-1 font-bold text-white"
-                                >
-                                    <span>雲端 e-Learning</span>
-                                    <ExternalLink size={15} className="text-[#B8D333]" />
-                                </a>
-                            </li>
                             <li>
                                 <a
                                     href="https://www.facebook.com/canetwork.hk"
