@@ -257,7 +257,7 @@ export default function Footer({ setActiveTab }) {
                             onTouchEnd={handlePressEnd}
                             onTouchCancel={handlePressEnd}
                             className="select-none cursor-pointer hover:text-slate-400 transition-colors"
-                            title="長按解鎖隱藏彩蛋"
+                            title="製作團隊"
                         >
                             © {currentYear} CA Network International Limited. 版權所有
                         </p>
